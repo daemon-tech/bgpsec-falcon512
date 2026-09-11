@@ -1,3 +1,7 @@
+### This project demonstrates my ability to independently learn a complex technical topic, implement it in Python, build a reproducible Docker environment, test the implementation and document the results.
+
+### Dieses Projekt demonstriert meine Fähigkeit, ein komplexes technisches Thema selbstständig zu erlernen, es in Python umzusetzen, eine reproduzierbare Docker-Umgebung aufzubauen, die Implementierung zu testen und die Ergebnisse zu dokumentieren.
+
 # BGPsec with Falcon-512: A Working Post-Quantum Implementation
 
 This repository contains a working implementation of BGPsec (RFC 8205) using pure Falcon-512 post-quantum signatures. The implementation demonstrates that 15-hop BGPsec paths with Falcon-512 are technically feasible.
