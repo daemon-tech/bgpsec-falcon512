@@ -90,21 +90,21 @@
     ]
   ],
   "size_metrics": {
-    "total_attr_size": 53159,
-    "data_size": 53155,
+    "total_attr_size": 53128,
+    "data_size": 53124,
     "num_hops": 80,
     "segment_size": 480,
-    "total_signature_size": 52435,
-    "avg_signature_size": 655.4375,
+    "total_signature_size": 52404,
+    "avg_signature_size": 655.05,
     "signature_block_overhead": 240,
     "nlri_size": 4,
-    "total_path_size": 53163,
+    "total_path_size": 53132,
     "exceeds_bgp_limit": false
   },
-  "update_message_size": 53184,
-  "keypair_generation_time": -2.2327616214752197,
-  "signing_time_seconds": 0.026002883911132812,
-  "verification_time_seconds": 0.011785745620727539,
+  "update_message_size": 53153,
+  "keypair_generation_time": 0.4128396511077881,
+  "signing_time_seconds": 0.019848346710205078,
+  "verification_time_seconds": 0.007979393005371094,
   "all_signatures_valid": true,
   "per_hop_verification": [
     true,
@@ -189,8 +189,8 @@
     true
   ],
   "performance_per_hop": {
-    "keypair_generation_ms": -27.909520268440247,
-    "signing_ms": 0.32503604888916016,
-    "verification_ms": 0.14732182025909424
+    "keypair_generation_ms": 5.160495638847351,
+    "signing_ms": 0.24810433387756348,
+    "verification_ms": 0.09974241256713867
   }
 }
